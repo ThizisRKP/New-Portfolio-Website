@@ -1,3 +1,4 @@
+import profileIMG from "../assets/images/Home/profile image.png";
 export const personalInfo = {
   name: "Krishnaprabhu R",
   title: "Java Full Stack Developer | MERN Stack Developer",
@@ -22,5 +23,5 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/krishnaprabhu-r-997b58275/",
   instagram: "https://replace insta link ",
   resume: "/Krishnaprabhu_R_Resume.pdf", // put your PDF in /public with this name
-  profileImage: "src/assets/images/Home/profile image.png", // e.g. '/profile.jpg' in /public; empty shows a placeholder
+  profileImage: profileIMG, // e.g. '/profile.jpg' in /public; empty shows a placeholder
 };

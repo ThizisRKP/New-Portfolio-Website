@@ -1,3 +1,4 @@
+import outsoureProjectImg from "../assets/images/projects/outsource media_screenshot.png";
 export interface Project {
   name: string;
   description: string;
@@ -40,7 +41,7 @@ export const projects: Project[] = [
     details:
       "Responsive layouts and reusable components showcasing the team’s creative services and portfolio across devices, with modern UI design and user-friendly navigation.",
     tech: ["HTML5", "CSS3", "JavaScript", "React", "Tailwind CSS"],
-    image: "src/assets/images/projects/outsource media_screenshot.png",
+    image: outsoureProjectImg,
     github: "https://github.com/ThizisRKP/Task-16---OutSource-Media-Website",
     demo: "https://outsourcemedia.netlify.app/",
   },
