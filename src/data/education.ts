@@ -1,0 +1,50 @@
+export const education = [
+  {
+    title: "Bachelor of Engineering in Computer Science Engineering",
+    org: "VSA Group of Institutions, Salem, Tamil Nadu",
+    date: "June 2025",
+    note: "CGPA: 7.57",
+  },
+  {
+    title: "MERN Stack Development (Certification)",
+    org: "KGiSL MicroCollege, Coimbatore, Tamil Nadu",
+    date: "Feb 2025 – Nov 2025",
+    note: "",
+  },
+];
+export const expertise: Record<string, string[]> = {
+  Frontend: [
+    "React",
+    "JavaScript (ES6+)",
+    "TypeScript",
+    "HTML5",
+    "CSS3",
+    "Tailwind CSS",
+    "Bootstrap",
+    "Material UI",
+  ],
+  Backend: [
+    "Java",
+    "Spring Boot",
+    "Spring Security",
+    "Microservices",
+    "Kafka",
+    "Hibernate",
+    "Node.js",
+    "Express.js",
+  ],
+  Database: ["MongoDB", "MySQL", "PostgreSQL"],
+  Tools: [
+    "Git",
+    "GitHub",
+    "CI/CD",
+    "Docker",
+    "AWS",
+    "Microsoft Azure",
+    "Netlify",
+    "Render",
+    "Vercel",
+    "JUnit",
+    "Mockito",
+  ],
+};
